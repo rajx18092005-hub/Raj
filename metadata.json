@@ -1,0 +1,6 @@
+{
+  "name": "MedicosTerm",
+  "description": "Medical Terminology, Nursing Notes, Medical Education, Root Word Decoder and Exam Preparation Platform for AIIMS, RRB, KGMU, and ESIC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
